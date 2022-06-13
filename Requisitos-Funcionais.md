@@ -1,8 +1,8 @@
 
-ID         |Nome do Requisito     |Situação    | User Story  |
+ID         |Nome do Requisito     |Situação    | Evidência  |
 :---------:|:--------------------|:----------:|:-----------:|
-RF01       |[Cadastro Associado](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC01-Cadastro-Associado)|Em desenvolvimento           |             | 
-RF02       |[Cadastro Voluntário](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC02-Cadastro-Voluntário)   |Em desenvolvimento|             | 
+RF01       |[Cadastro Associado](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC01-Cadastro-Associado)|Em desenvolvimento           |[Documento](https://docs.google.com/document/d/1biGMIbIBKydupy-6qJQVGgRSOyeMq1tI/edit)| 
+RF02       |[Cadastro Voluntário](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC02-Cadastro-Voluntário)   |Em desenvolvimento|[Documento](https://docs.google.com/document/d/1biGMIbIBKydupy-6qJQVGgRSOyeMq1tI/edit)| 
 RF03       |[Gerar assinatura digital](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC03-Gerar-assinatura-digital)|Não implementado|             | 
 RF04       |[CRUD  Pergutas frequentes](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC04-CRUD-Perguntas-Frequentes)|Não implementado             |             |
 RF05       |[Controle do estado da requisição do cadastro](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC05-Controle-do-estado-da-requisição-do-cadastro)|Não implementado             |             |
