@@ -15,6 +15,5 @@ RF11       |[Verificação das informações do usuário](https://github.com/Dan
 RF12       |[Formulário para envio de dúvidas email AVICO](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC12-Formulário-para-envio-de-dúvidas-email-AVICO)|Não implementado            |             |
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
-* #### [Requisitos funcionais](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Requisitos-Funcionais)
 * #### [Requisitos não-funcionais](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Requisitos-não-funcionais)
 
