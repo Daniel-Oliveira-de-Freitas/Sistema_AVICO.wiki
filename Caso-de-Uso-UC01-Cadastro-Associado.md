@@ -1,5 +1,5 @@
 **Nome**| Cadastro Associado
-:---:|:---:|
+:---:|:---|
 **Descrição** | - |
 **Atores** | - |
 **Prioridade** | - |
