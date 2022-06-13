@@ -1,6 +1,6 @@
 
 ID         |Nome do Requisito     |Situação    | User Story  |
-:---------:|:--------------------:|:----------:|:-----------:|
+:---------:|:--------------------|:----------:|:-----------:|
 RF01       |[Cadastro Associado](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC01-Cadastro-Associado)|Em desenvolvimento           |             | 
 RF02       |[Cadastro Voluntário](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC02-Cadastro-Voluntário)   |Em desenvolvimento|             | 
 RF03       |[Gerar assinatura digital](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC03-Gerar-assinatura-digital)|Não implementado|             | 
