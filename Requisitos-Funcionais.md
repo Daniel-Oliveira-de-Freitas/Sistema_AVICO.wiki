@@ -3,11 +3,11 @@ ID         |Nome do Requisito     |Situação    | User Story  |
 :---------:|:--------------------:|:----------:|:-----------:|
 RF01       |[Cadastro Associado](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC01-Cadastro-Associado)|Em desenvolvimento           |             | 
 RF02       |[Cadastro Voluntário](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC02-Cadastro-Voluntário)   |Em desenvolvimento|             | 
-RF03       | Gerar assinatura digital|Não implementado            |             | 
-RF04       | CRUD  Pergutas frequentes|Não implementado             |             |
-RF05       | Controle do estado da requisição do cadastro|Não implementado             |             |
-RF06       | Visualizar, editar ou excluir Voluntários|Não implementado             |             |
-RF07       | Visualizar, editar ou excluir Associados|Não implementado             |             |
+RF03       |[Gerar assinatura digital](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC03-Gerar-assinatura-digital)|Não implementado|             | 
+RF04       |[CRUD  Pergutas frequentes](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC04-CRUD-Perguntas-Frequentes)|Não implementado             |             |
+RF05       |[Controle do estado da requisição do cadastro](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC05-Controle-do-estado-da-requisição-do-cadastro)|Não implementado             |             |
+RF06       |[Visualizar, editar ou excluir Voluntários](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC06-Visualizar,-editar-ou-excluir-Voluntários)|Não implementado             |             |
+RF07       |[Visualizar, editar ou excluir Associados](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC07-Visualizar,-editar-ou-excluir-Associados)|Não implementado             |             |
 RF08       | Solicitar atendimento pessoal|Não implementado             |             |
 RF09       | Login de acesso|Não implementado|             |
 RF10       | Cadastro notícia|Não implementado|             |
