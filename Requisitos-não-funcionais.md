@@ -1,5 +1,5 @@
 ID         |Nome do Requisito     |Descrição   |
-:---------:|:--------------------:|:----------|
+:---------:|:--------------------|:----------|
 RNF01      |Disponível 24h        |O sistema deve estar disponível 24h por dia.|             
 RNF02      |Interface responsiva  |A interface deve ser responsiva para suportar diferentes aparelhos.|             
 RNF03      |Ícone chatbot         |O pop-up do chatbot deverá em todas as páginas.|             
