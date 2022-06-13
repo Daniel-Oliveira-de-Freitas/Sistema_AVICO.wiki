@@ -1,12 +1,11 @@
 ID         |Nome do Requisito     |Descrição   |
-:---------:|:--------------------:|:----------:|
-RNF01      |                      |            |             
-RNF02      |                      |            |             
-RNF03      |                      |            |             
-RNF04      |                      |            |             
-RNF05      |                      |            |             
-RNF06      |                      |            |             
-RNF07      |                      |            |             
+:---------:|:--------------------:|:----------|
+RNF01      |Disponível 24h        |O sistema deve estar disponível 24h por dia.|             
+RNF02      |Interface responsiva  |A interface deve ser responsiva para suportar diferentes aparelhos.|             
+RNF03      |Ícone chatbot         |O pop-up do chatbot deverá em todas as páginas.|             
+RNF04      |Feedback de uso       |Toda operação realizada no sistema deverá receber um retorno|             
+RNF05      |Informações sensíveis |Toda informação sensível não devem ser armazenada no banco de dados do sistema|             
+RNF06      |Opção da navbar por cliques| Todas as opções da navbar deverão ser expandidas por clique|                          
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
 * #### [Requisitos funcionais](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Requisitos-Funcionais)
