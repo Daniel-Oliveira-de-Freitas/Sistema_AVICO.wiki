@@ -1,6 +1,6 @@
 
 ID         |Nome do Requisito     |Evidência     | Quem utilizará  | Situação    | User Story  |
-:---------:|:--------------------:|:-----------:|:-------------:|:-----------:|:-----------:|
+:---------:|:--------------------:|:-----------:|:-----------:|:---------:|:---------:|
 RF01       |Cadastro Associado|[Documento](https://docs.google.com/document/d/1biGMIbIBKydupy-6qJQVGgRSOyeMq1tI/edit)| Usuário|Em desenvolvimento| |
 RF02       |Cadastro Voluntário|[Documento](https://docs.google.com/document/d/1biGMIbIBKydupy-6qJQVGgRSOyeMq1tI/edit)|Usuário|Em desenvolvimento| |
 RF03       | Gerar assinatura digital |-| Automatizado pelo sistema|Não implementado| |
