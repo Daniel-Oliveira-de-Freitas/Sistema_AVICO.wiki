@@ -8,9 +8,9 @@ RF04       |[CRUD  Pergutas frequentes](https://github.com/Daniel-Oliveira-de-Fr
 RF05       |[Controle do estado da requisição do cadastro](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC05-Controle-do-estado-da-requisição-do-cadastro)|Não implementado             |             |
 RF06       |[Visualizar, editar ou excluir Voluntários](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC06-Visualizar,-editar-ou-excluir-Voluntários)|Não implementado             |             |
 RF07       |[Visualizar, editar ou excluir Associados](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC07-Visualizar,-editar-ou-excluir-Associados)|Não implementado             |             |
-RF08       | Solicitar atendimento pessoal|Não implementado             |             |
-RF09       | Login de acesso|Não implementado|             |
-RF10       | Cadastro notícia|Não implementado|             |
-RF11       | Verificação das informações do usuário|Não implementado             |             |
-RF12       | Formulário para envio de dúvidas email AVICO|Não implementado            |             |
+RF08       |[Solicitar atendimento pessoal](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC08-Solicitar-atendimento-pessoal)|Não implementado|             |
+RF09       |[Login de acesso](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC09-Login-de-acesso)|Não implementado|             |
+RF10       |[Cadastro notícia](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC10-Cadastro-notícia)|Não implementado|             |
+RF11       |[Verificação das informações do usuário](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC11-Verificação-das-informações-do-usuário)|Não implementado|             |
+RF12       |[Formulário para envio de dúvidas email AVICO](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC12-Formulário-para-envio-de-dúvidas-email-AVICO)|Não implementado            |             |
 
