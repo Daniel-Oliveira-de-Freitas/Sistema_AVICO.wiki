@@ -6,7 +6,7 @@ RNF03      |Ícone chatbot         |O pop-up do chatbot deverá em todas as pág
 RNF04      |Feedback de uso       |Toda operação realizada no sistema deverá receber um retorno|             
 RNF05      |Informações sensíveis |Toda informação sensível não devem ser armazenada no banco de dados do sistema|             
 RNF06      |Opção da navbar por cliques| Todas as opções da navbar deverão ser expandidas por clique|
-RNF07      |Controle de mensagens spam| O chatbot fara Classificação mensagens de Spam |
+RNF07      |Controle de mensagens spam no chatbot| O chatbot fara classificação mensagens de Spam |
 RNF08      | | |    
 RNF09      | | |
 RNF10      | | |                      
