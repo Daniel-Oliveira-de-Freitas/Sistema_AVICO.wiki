@@ -5,7 +5,11 @@ RNF02      |Interface responsiva  |A interface deve ser responsiva para suportar
 RNF03      |Ícone chatbot         |O pop-up do chatbot deverá em todas as páginas.|             
 RNF04      |Feedback de uso       |Toda operação realizada no sistema deverá receber um retorno|             
 RNF05      |Informações sensíveis |Toda informação sensível não devem ser armazenada no banco de dados do sistema|             
-RNF06      |Opção da navbar por cliques| Todas as opções da navbar deverão ser expandidas por clique|                          
+RNF06      |Opção da navbar por cliques| Todas as opções da navbar deverão ser expandidas por clique|
+RNF07      | | |
+RNF08      | | |    
+RNF09      | | |
+RNF10      | | |                      
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
 * #### [Requisitos funcionais](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Requisitos-Funcionais)
