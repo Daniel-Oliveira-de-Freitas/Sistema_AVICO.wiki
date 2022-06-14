@@ -1,14 +1,15 @@
 **Nome**| Cadastro Associado
 :---:|:---|
-**Descrição** | - |
-**Atores** | - |
-**Prioridade** | - |
-**Requisitos não-funcionais associados:** | - |
-**Pré-condições:** | - |
-**Pós-condições:** | - |
+**Descrição** | O sistema permitirá que os usuários efetuem o cadastro como associados|
+**Atores** | Usuário |
+**Prioridade** | Essencial |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF04, RNF05, RNF08, RNF09 |
+**Pré-condições:** | Estar na tela de cadastro |
+**Pós-condições:** | Armazenamento das mensagens e mensagem de cadastro concluído|
 **Fluxo de eventos:**
-**Fluxo principal:**| - |
-**Fluxo de exceção 1:**| - |
+**Fluxo principal:**| 1. O usuário faz leitura dos termos 2. O usuário seleciona a opção que deseja ser associado 3. O usuário preenche os campos solicitados 4. O usuário concorda com os termos 5.O usuário confirma o cadastro |
+**Fluxo de exceção 1:**| 3. O usuário não preenche todos os campos solicitados  4. Sistema apresentará mensagem de erro solicitando os campos obrigatórios|
+**Fluxo de exceção 2:**| 4. O usuário não concorda com os termos 5. Sistema enviará uma mensagem requisitando o usuário concordar com os termos para poder se cadastrar como associado |
 
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
