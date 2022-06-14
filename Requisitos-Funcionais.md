@@ -13,6 +13,7 @@ RF09       |[Login de acesso](https://github.com/Daniel-Oliveira-de-Freitas/Sist
 RF10       |[Cadastro notícia](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC10-Cadastro-notícia)|Não implementado|17:25 - [Reunião AVICO validação dos requisitos](https://drive.google.com/drive/u/2/folders/1EOy1B9ZcA6B-a5SnkA6vINA63ByYIB7M)|
 RF11       |[Verificação das informações do usuário](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC11-Verificação-das-informações-do-usuário)|Não implementado|             |
 RF12       |[Formulário para envio de dúvidas email AVICO](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Caso-de-Uso-UC12-Formulário-para-envio-de-dúvidas-email-AVICO)|Não implementado            |13:10 - [Reunião AVICO validação dos requisitos](https://drive.google.com/drive/u/2/folders/1EOy1B9ZcA6B-a5SnkA6vINA63ByYIB7M)|
+RF13 |CRUD informações sobre atendimento psicossocial |Não implementado| 29:40 - [Reunião AVICO validação dos requisitos](https://drive.google.com/drive/u/2/folders/1EOy1B9ZcA6B-a5SnkA6vINA63ByYIB7M) |
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
 * #### [Requisitos não-funcionais](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki/Requisitos-não-funcionais)
