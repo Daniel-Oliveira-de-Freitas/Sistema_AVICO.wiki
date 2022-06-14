@@ -7,8 +7,8 @@ RNF04      |Feedback de uso       |Toda operação realizada no sistema deverá 
 RNF05      |Informações sensíveis |Toda informação sensível não devem ser armazenada no banco de dados do sistema|             
 RNF06      |Opção da navbar por cliques| Todas as opções da navbar deverão ser expandidas por clique|
 RNF07      |Controle de mensagens spam no chatbot| O chatbot fara classificação mensagens de Spam |
-RNF08      | | |    
-RNF09      | | |
+RNF08      |Interface intuitiva |A interface gráfica do sistema deverá ser intuitiva. |    
+RNF09      |Interface adaptiva |A interface do sistema deve ser adaptável ao tipo de usuário logado, de acordo com as atividades do mesmo. |
 RNF10      | | |                      
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
