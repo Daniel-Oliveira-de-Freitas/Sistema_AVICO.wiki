@@ -1,14 +1,15 @@
 **Nome**| CRUD informações sobre atendimento psicossocial
 :---:|:---|
-**Descrição** | - |
-**Atores** | - |
-**Prioridade** | - |
-**Requisitos não-funcionais associados:** | - |
-**Pré-condições:** | - |
-**Pós-condições:** | - |
+**Descrição** | O voluntario ou administrador poderá cadastrar, editar, excluir informações sobre o atendimento psicossocial |
+**Atores** | Voluntário, Administrador |
+**Prioridade** | Essencial |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03, RNF04, RNF08, RNF09 |
+**Pré-condições:** | Voluntário e Administrador estarem logados no sistema |
+**Pós-condições:** | Voluntário e Administrador salvam as informações |
 **Fluxo de eventos:**
-**Fluxo principal:**| - |
-**Fluxo de exceção 1:**| - |
+**Fluxo principal:**| 1. Voluntário ou Administrador cadastra informações sobre atendimento psicossocial do usuário 2. Voluntário ou Administrador salva as informações cadastradas |
+**Fluxo alternativo 1:**| 1. Voluntário ou Administrador edita informações sobre atendimento psicossocial do usuário 2. Voluntário ou Administrador salva as informações editadas |
+**Fluxo alternativo 2:**| 1. Voluntário ou Administrador exclui informações sobre atendimento psicossocial do usuário 2. Voluntário ou Administrador salva a exclusão das informações |
 
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
