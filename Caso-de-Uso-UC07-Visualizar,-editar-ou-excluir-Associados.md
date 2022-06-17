@@ -1,14 +1,16 @@
 **Nome**| Visualizar, editar ou excluir Associados
 :---:|:---:|
-**Descrição** | - |
-**Atores** | - |
-**Prioridade** | - |
-**Requisitos não-funcionais associados:** | - |
-**Pré-condições:** | - |
-**Pós-condições:** | - |
+**Descrição** | O administrador poderá acessar uma tabela com todos os associados do sistema e poder editar ou excluir eles |
+**Atores** | Administrador |
+**Prioridade** | Essencial |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF04, RNF08, RNF09 |
+**Pré-condições:** | Estar logado como administrador no sistema |
+**Pós-condições:** | Poder visualizar, editar ou excluir um associado |
 **Fluxo de eventos:**
-**Fluxo principal:**| - |
-**Fluxo de exceção 1:**| - |
+**Fluxo principal:**| 1. Administrador acessa seu Dashboard dos associados 2. Sistema apresenta todos os associados da AVICO 3. Administrador clica em visualizar informação de um associados 4. Sistema exibe as informações do associados |
+**Fluxo alternativo 01:**| 1. Administrador acessa seu Dashboard dos associados 2. Sistema apresenta todos os associados da AVICO 3. Administrador clica editar informação de um associados 4. Sistema exibe as informações do associados para edição 5. Administrador faz as alterações necessários 6. Administrador clica em atualizar informações 7. Sistema informa que as informações do associados foram atualizadas |
+**Fluxo alternativo 02:**| 1. Administrador acessa seu Dashboard dos associados 2. Sistema apresenta todos os associados da AVICO 3. Administrador clica excluir um associados 4. Sistema pergunta novamente se tem certeza que deseja excluir o associados 5. Administrador confirma exclusão 6. Sistema informa que o associados foi excluído |
+**Fluxo de exceção 01:**| 1. Administrador acessa seu Dashboard dos associados 2. Sistema apresenta todos os associados da AVICO 3. Administrador clica editar informação de um associados 4. Sistema exibe as informações do associados para edição 5. Administrador deixa campos vazios 6. Administrador clica em atualizar informações 7. Sistema informa todos os campos são obrigatórios |
 
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
