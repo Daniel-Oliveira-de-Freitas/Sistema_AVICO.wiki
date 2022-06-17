@@ -1,14 +1,14 @@
 **Nome**| Login de acesso
 :---:|:---:|
-**Descrição** | - |
-**Atores** | - |
-**Prioridade** | - |
-**Requisitos não-funcionais associados:** | - |
+**Descrição** | O usuário realiza o login no site da AVICO |
+**Atores** | Usuário |
+**Prioridade** | Essencial |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF04, RNF08  |
 **Pré-condições:** | - |
-**Pós-condições:** | - |
+**Pós-condições:** | Usuário logado |
 **Fluxo de eventos:**
-**Fluxo principal:**| - |
-**Fluxo de exceção 1:**| - |
+**Fluxo principal:**| 1. Usuário preenche as informações de login 2. Usuário clica em logar-se 3. Sistema libera o acesso do usuário |
+**Fluxo de exceção 1:**| 1. Usuário não preenche todas as informações de login 2. Usuário clica em logar-se 3. Sistema informa que os campos são obrigatórios|
 
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
