@@ -1,14 +1,14 @@
 **Nome**| Solicitar atendimento pessoal
 :---:|:---:|
-**Descrição** | - |
-**Atores** | - |
-**Prioridade** | - |
-**Requisitos não-funcionais associados:** | - |
-**Pré-condições:** | - |
-**Pós-condições:** | - |
+**Descrição** | Quando necessário o usuário poderá solicitar atendimento pessoal ao chatbot da AVICO |
+**Atores** | Usuário |
+**Prioridade** | Essencial |
+**Requisitos não-funcionais associados:** | RNF02, RNF03, RNF04 |
+**Pré-condições:** | O usuário estará usando o chatbot |
+**Pós-condições:** | Um atendente irá auxiliar o usuário |
 **Fluxo de eventos:**
-**Fluxo principal:**| - |
-**Fluxo de exceção 1:**| - |
+**Fluxo principal:**| 1.O usuário solicita um atendimento pessoal 2.Sistema busca um atendente da região do usuário 3. Sistema informa que conexão foi estabelecida|
+**Fluxo de exceção 1:**| 1.O usuário solicita um atendimento pessoal 2.Sistema busca um atendente da região do usuário 3. Sistema informa que não a atendentes disponíveis no momento |
 
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
