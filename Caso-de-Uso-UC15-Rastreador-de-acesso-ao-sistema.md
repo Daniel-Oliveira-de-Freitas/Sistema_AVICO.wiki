@@ -1,13 +1,13 @@
 **Nome**| Rastreador de acesso ao sistema
 :---:|:---|
-**Descrição** | - |
-**Atores** | - |
-**Prioridade** | - |
+**Descrição** | O sistema rastreia os usuários que acessam o site |
+**Atores** | Usuários |
+**Prioridade** | média |
 **Requisitos não-funcionais associados:** | - |
-**Pré-condições:** | - |
-**Pós-condições:** | - |
+**Pré-condições:** | Acessar o site |
+**Pós-condições:** | Usuários rastreados |
 **Fluxo de eventos:**
-**Fluxo principal:**| - |
+**Fluxo principal:**| 1. O Usuário acessa o site 2. O sistema rastreia a localização do usuário 3. O sistema armazena o localização do usuário |
 **Fluxo de exceção 1:**| - |
 
 
