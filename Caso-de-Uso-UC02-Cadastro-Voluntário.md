@@ -7,7 +7,7 @@
 **Pré-condições:** | Estar na tela de cadastro |
 **Pós-condições:** | Armazenamento das mensagens e mensagem de cadastro concluído |
 **Fluxo de eventos:**
-**Fluxo principal:**| 1. O usuário faz leitura dos termos 2. O usuário seleciona a opção que deseja ser voluntário 3. O usuário preenche os campos solicitados 4. O usuário concorda com os termos 5. O usuário confirma o cadastro |
+**Fluxo principal:**| 1. O usuário seleciona a opção que deseja ser voluntário 2. O usuário faz leitura dos termos 3. O usuário concorda com os termos  4. O usuário preenche os campos solicitados  5. O usuário confirma o cadastro |
 **Fluxo de exceção 1:**| 3. O usuário não preenche todos os campos solicitados  4. Sistema apresentará mensagem de erro solicitando os campos obrigatórios| |
 **Fluxo de exceção 2:**| 4. O usuário não concorda com os termos 5. Sistema enviará uma mensagem requisitando o usuário concordar com os termos para poder se cadastrar como associado |
 
