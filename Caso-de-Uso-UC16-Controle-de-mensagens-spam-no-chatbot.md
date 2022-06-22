@@ -1,7 +1,7 @@
 **Nome**| Rastreador de acesso ao sistema
 :---:|:---|
-**Descrição** | O sistema rastreia os usuários que acessam o site |
-**Atores** | Usuários |
+**Descrição** | O chatbot fara classificação de mensagens consideradas como Spam |
+**Atores** | - |
 **Prioridade** | média |
 **Requisitos não-funcionais associados:** | - |
 **Pré-condições:** | Acessar o site |
