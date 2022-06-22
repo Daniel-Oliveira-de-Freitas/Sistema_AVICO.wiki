@@ -3,7 +3,7 @@
 **Descrição** | O voluntario ou administrador poderá cadastrar, editar, excluir informações sobre o atendimento psicossocial |
 **Atores** | Voluntário, Administrador |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03, RNF04, RNF08, RNF09 |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03, RNF04 |
 **Pré-condições:** | Voluntário e Administrador estarem logados no sistema |
 **Pós-condições:** | Voluntário e Administrador salvam as informações |
 **Fluxo de eventos:**
