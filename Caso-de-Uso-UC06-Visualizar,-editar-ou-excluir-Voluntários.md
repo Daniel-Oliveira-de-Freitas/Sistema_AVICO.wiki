@@ -3,7 +3,7 @@
 **Descrição** | O administrador poderá acessar uma tabela com todos os voluntário do sistema e poder editar ou excluir eles |
 **Atores** | Administrador |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF04, RNF08, RNF09 |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03, RNF04 |
 **Pré-condições:** | Estar logado como administrador no sistema |
 **Pós-condições:** | Poder visualizar, editar ou excluir um voluntário|
 **Fluxo de eventos:**
