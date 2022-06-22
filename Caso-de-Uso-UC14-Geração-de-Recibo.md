@@ -3,7 +3,7 @@
 **Descrição** | O sistema gera um recibo após doação |
 **Atores** | Associados ou Usuários |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03, RNF04, RNF08  |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03  |
 **Pré-condições:** | - |
 **Pós-condições:** | Geração do recibo |
 **Fluxo de eventos:**
