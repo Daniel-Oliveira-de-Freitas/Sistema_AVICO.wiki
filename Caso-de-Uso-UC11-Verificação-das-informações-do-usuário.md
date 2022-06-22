@@ -3,7 +3,7 @@
 **Descrição** | Ao aceitar os termos o sistema verificara as informação |
 **Atores** | usuário |
 **Prioridade** | essencial |
-**Requisitos não-funcionais associados:** | RNF05 |
+**Requisitos não-funcionais associados:** | - |
 **Pré-condições:** | preencher as informações e aceitar os termos |
 **Pós-condições:** | permitir que o usuário gere sua assinatura digital  |
 **Fluxo de eventos:**
