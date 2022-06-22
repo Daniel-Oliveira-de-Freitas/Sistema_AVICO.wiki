@@ -3,7 +3,7 @@
 **Descrição** | Quando necessário o usuário poderá solicitar atendimento pessoal ao chatbot da AVICO |
 **Atores** | Usuário |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF02, RNF03, RNF04, RNF08 |
+**Requisitos não-funcionais associados:** | RNF02, RNF03 |
 **Pré-condições:** | O usuário estará usando o chatbot |
 **Pós-condições:** | Um atendente irá auxiliar o usuário |
 **Fluxo de eventos:**
