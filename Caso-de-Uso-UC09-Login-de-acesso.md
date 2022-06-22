@@ -3,7 +3,7 @@
 **Descrição** | O usuário realiza o login no site da AVICO |
 **Atores** | Usuário |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF04, RNF08  |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03  |
 **Pré-condições:** | - |
 **Pós-condições:** | Usuário logado |
 **Fluxo de eventos:**
