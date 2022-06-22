@@ -3,7 +3,7 @@
 **Descrição** | O sistema permitira que sejam cadastrados perguntas e suas respostas na página de perguntas frequentes |
 **Atores** | Voluntário/Administrador |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03, RNF04, RNF08 |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03 |
 **Pré-condições:** | Estar logado como voluntário ou administrador |
 **Pós-condições:** | Poder adicionar, atualizar, ler e excluir perguntas e respostas |
 **Fluxo de eventos:**
