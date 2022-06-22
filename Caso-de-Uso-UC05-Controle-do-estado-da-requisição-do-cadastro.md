@@ -3,7 +3,7 @@
 **Descrição** | O usuário ao preencher o cadastro ficará com um estado de requisição para a sua conclusão, podendo ser pendente ou aguardando a finalização |
 **Atores** | Usuário |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF01, RNF08 |
+**Requisitos não-funcionais associados:** | RNF01, RNF03 |
 **Pré-condições:** | Preencher o cadastro de voluntário ou associado |
 **Pós-condições:** | Possuir um controle de estado que o informe a situação para a conclusão do cadastro |
 **Fluxo de eventos:**
