@@ -3,7 +3,7 @@
 **Descrição** | O sistema permitirá que os usuários efetuem o cadastro como associados|
 **Atores** | Usuário |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF04, RNF05, RNF08, RNF09 |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03, RNF04 |
 **Pré-condições:** | Estar na tela de cadastro |
 **Pós-condições:** | Armazenamento das mensagens e mensagem de cadastro concluído|
 **Fluxo de eventos:**
