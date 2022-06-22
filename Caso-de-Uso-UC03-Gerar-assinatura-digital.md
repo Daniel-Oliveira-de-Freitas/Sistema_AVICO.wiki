@@ -3,7 +3,7 @@
 **Descrição** | Após o cadastro e verificação dos dados do usuário o sistema fornecerá o uso da assinatura digital para finalização do cadastro |
 **Atores** | Usuário |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF04, RNF08 |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03|
 **Pré-condições:** | Ter se cadastrado no sistema e passado na verificação das informações do usuário  |
 **Pós-condições:** | Conclusão do cadastro |
 **Fluxo de eventos:**
