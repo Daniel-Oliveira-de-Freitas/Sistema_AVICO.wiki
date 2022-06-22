@@ -3,7 +3,7 @@
 **Descrição** | Os voluntários/administrador poderão cadastrar notícias no sistema, para aparecerem tanto no carrossel quanto na página de notícias |
 **Atores** | Voluntário/Administrador |
 **Prioridade** | Essencial |
-**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF04, RNF08, RNF09 |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03, RNF04 |
 **Pré-condições:** | Estar logado no sistema |
 **Pós-condições:** | Notícia cadastrada |
 **Fluxo de eventos:**
