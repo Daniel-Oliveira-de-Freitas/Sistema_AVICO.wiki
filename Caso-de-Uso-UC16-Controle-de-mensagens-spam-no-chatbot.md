@@ -1,14 +1,13 @@
 **Nome**| Rastreador de acesso ao sistema
 :---:|:---|
 **Descrição** | O chatbot fara classificação de mensagens consideradas como Spam |
-**Atores** | - |
-**Prioridade** | média |
-**Requisitos não-funcionais associados:** | - |
+**Atores** | Usuário |
+**Prioridade** | alta |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03 |
 **Pré-condições:** | Acessar o site |
-**Pós-condições:** | Usuários rastreados |
+**Pós-condições:** | Chatbot não irá responder a pergunta (spam) |
 **Fluxo de eventos:**
-**Fluxo principal:**| 1. O Usuário acessa o site 2. O sistema rastreia a localização do usuário 3. O sistema armazena o localização do usuário |
-**Fluxo de exceção 1:**| - |
+**Fluxo principal:**| 1. O Usuário acessa o site 2. O Usuário clica no pop-up do chatbot 3. O Usuário digita uma pergunta contendo um spam (por exemplo apoio para um determinado partido político) 4. O chatbot irá informar que aquela mensagem foi considerada um spam e que não irá responde-la|
 
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
