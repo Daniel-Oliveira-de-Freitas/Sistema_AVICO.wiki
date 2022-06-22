@@ -3,7 +3,7 @@
 **Descrição** | O usuário envia um email com duvida para a AVICO |
 **Atores** | Usuário |
 **Prioridade** | Alta |
-**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03, RNF04, RNF08 |
+**Requisitos não-funcionais associados:** | RNF01, RNF02, RNF03 |
 **Pré-condições:** | preencher os campos |
 **Pós-condições:** | email enviado |
 **Fluxo de eventos:**
