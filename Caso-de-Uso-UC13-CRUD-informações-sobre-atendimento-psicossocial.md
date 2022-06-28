@@ -7,9 +7,10 @@
 **Pré-condições:** | Voluntário e Administrador estarem logados no sistema |
 **Pós-condições:** | Voluntário e Administrador salvam as informações |
 **Fluxo de eventos:**
-**Fluxo principal:**| 1. Voluntário ou Administrador cadastra informações sobre atendimento psicossocial do usuário 2. Voluntário ou Administrador salva as informações cadastradas |
-**Fluxo alternativo 1:**| 1. Voluntário ou Administrador edita informações sobre atendimento psicossocial do usuário 2. Voluntário ou Administrador salva as informações editadas |
-**Fluxo alternativo 2:**| 1. Voluntário ou Administrador exclui informações sobre atendimento psicossocial do usuário 2. Voluntário ou Administrador salva a exclusão das informações |
+**Fluxo principal:**| 1. Voluntário ou Administrador acessa a página do atendimento psicossocial. 2. Sistema exibe as informações atuais. 3. Sistema mostra as opções de adicionar, editar ou excluir as informações. |
+**Fluxo alternativo 1:**| 1. Voluntário ou Administrador cadastra informações sobre atendimento psicossocial do usuário 2. Voluntário ou Administrador salva as informações cadastradas |
+**Fluxo alternativo 2:**| 1. Voluntário ou Administrador edita informações sobre atendimento psicossocial do usuário 2. Voluntário ou Administrador salva as informações editadas |
+**Fluxo alternativo 3:**| 1. Voluntário ou Administrador exclui informações sobre atendimento psicossocial do usuário 2. Voluntário ou Administrador salva a exclusão das informações |
 
 
 * #### [Home](https://github.com/Daniel-Oliveira-de-Freitas/Sistema_AVICO/wiki)
