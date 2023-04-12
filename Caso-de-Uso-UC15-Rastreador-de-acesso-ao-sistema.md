@@ -2,7 +2,7 @@
 :---:|:---|
 **Descrição** | O sistema rastreia os usuários que acessam o site |
 **Atores** | Usuários |
-**Prioridade** | média |
+**Prioridade** | baixa |
 **Requisitos não-funcionais associados:** | - |
 **Pré-condições:** | Acessar o site |
 **Pós-condições:** | Usuários rastreados |
