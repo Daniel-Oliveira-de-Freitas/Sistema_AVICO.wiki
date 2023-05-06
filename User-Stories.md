@@ -4,3 +4,5 @@
 * US04: Eu, como usuário, poderei me logar no sistema.
 * US05: Eu, como usuário, poderei me associar a avico (suporte jurídico, psicossocial ou contribuinte).
 * US06: Eu, como voluntário ou administrador, poderei realizar o cadastro de perguntas úteis no sistema.
+* US07: Eu, como voluntário ou administrador, poderei realizar o cadastro de notícias no sistema.
+* US08: Eu, como visitante, poderia visualizar as notícias da AVICO.
